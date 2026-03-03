@@ -3,7 +3,6 @@
 An interactive, story-driven crime thriller built using Python.
 Inspired by Netflix-style psychological crime dramas.
 
----
 
 ##  About The Game
 
@@ -16,7 +15,7 @@ Collect hidden clues.
 Analyze psychological behavior.
 Solve the case before time runs out.
 
----
+
 
 
 
@@ -32,7 +31,7 @@ python main.py
 3. Choose options carefully.
 4. Solve the crime before it's too late.
 
----
+
 
 
 ##  Author
